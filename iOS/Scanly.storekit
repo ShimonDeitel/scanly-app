@@ -1,0 +1,29 @@
+{
+  "identifier" : "Scanly",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "4.99",
+      "familyShareable" : false,
+      "internalID" : "scanly_pro_unlock",
+      "localizations" : [
+        {
+          "description" : "Unlimited scans, PDF export, and OCR text copy.",
+          "displayName" : "Scanly Pro",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "scanly_pro_unlock",
+      "referenceName" : "Scanly Pro",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_locale" : "en_US"
+  },
+  "subscriptionGroups" : [],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
